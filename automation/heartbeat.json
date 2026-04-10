@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "timestamp": "2024-01-27T10:30:00Z",
+  "service": "auth-gateway",
+  "version": "1.2.3",
+  "dependencies": {
+    "database": "healthy",
+    "redis": "healthy",
+    "key_vault": "healthy"
+  },
+  "metrics": {
+    "cpu_usage": 0.15,
+    "memory_usage": 0.6,
+    "request_latency_avg": 0.02,
+    "active_connections": 125
+  }
+}
